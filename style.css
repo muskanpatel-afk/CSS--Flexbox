@@ -1,0 +1,121 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Flexbox Navbar */
+.logo img {
+    width: 150px;
+    height: 65px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 10px 25px;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: royal teal;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: orange;
+}
+
+button {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* Home Page */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: lightblue;
+}
+
+.hero h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.hero a {
+    display: inline-block;
+    margin-top: 20px;
+    background: navy;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: navy;
+    color: wheat;
+}
+
+/* Grid Page */
+.heading {
+    text-align: center;
+    margin: 35px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+.course {
+    background: azure;
+    padding:  40px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.course h2 {
+    margin-bottom: 10px;
+}
+
+
+/* Same background as Home Page */
+body {
+    background-color: royal teal;
+}
+
+/* Course heading */
+.heading {
+    color: #17345d;
+}
+
+/* Course cards */
+.course {
+    background-color: white;
+    border: 1px solid #c5dfed;
+    border-top: 4px solid #d99a20;
+}
+
